@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lição 10 — O Cântico de Moisés: Advertência e Esperança</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4ecd8;--paper:#fbf6e9;--ink:#2b2417;--soft:#5b5236;--gold:#a87f2e;--deep:#7a5a16;--line:#d8c9a3;--hseg:#f6e4ad;--hw:#e2b53d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Spectral',Georgia,serif;line-height:1.7}
+.wrap{max-width:780px;margin:0 auto;padding:0 22px 140px}
+.bar{position:sticky;top:0;z-index:50;margin:0 -22px 30px;background:var(--paper);border-bottom:1px solid var(--line);box-shadow:0 6px 18px -10px rgba(80,60,20,.3)}
+.bi{max-width:780px;margin:0 auto;padding:12px 22px;display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}
+.btn{font-family:inherit;font-size:15px;cursor:pointer;border:1px solid var(--gold);background:var(--paper);color:var(--deep);padding:8px 16px;border-radius:999px}
+.btn:hover{background:var(--gold);color:#fff}
+.btn.p{background:var(--gold);color:#fff}
+.btn:disabled{opacity:.4;cursor:default}
+.ctl{display:flex;align-items:center;gap:7px;font-size:13px;color:var(--soft)}
+select{border:1px solid var(--line);background:var(--paper);border-radius:8px;padding:5px 8px;font-size:13px;max-width:170px}
+input[type=range]{width:108px;accent-color:var(--gold)}
+.status{margin-left:auto;font-size:12.5px;color:var(--soft);font-style:italic}
+header{text-align:center;padding:34px 0 8px}
+.kicker{font-family:'Cormorant Garamond',serif;letter-spacing:.42em;text-transform:uppercase;font-size:14px;color:var(--deep);font-weight:600}
+.date{font-style:italic;color:var(--soft);font-size:15px}
+h1{font-family:'Cormorant Garamond',serif;font-size:clamp(32px,7vw,50px);line-height:1.1;margin:14px 0 6px}
+.hint{text-align:center;font-style:italic;color:var(--soft);font-size:14px;margin:6px 0 26px}
+.app{text-align:center;margin:0 0 20px}
+.app a{display:inline-block;border:1px solid var(--gold);border-radius:999px;padding:8px 18px;color:var(--deep);text-decoration:none;font-size:15px;background:var(--paper)}
+.app a:hover{background:var(--gold);color:#fff}
+.seg{cursor:pointer;border-radius:8px;padding:3px 8px;margin:0 -8px;outline:none}
+.seg:hover{background:#f1e6c5}
+.seg.active{background:var(--hseg);box-shadow:inset 3px 0 0 var(--gold)}
+.w{border-radius:4px;padding:0 1px}
+.w.on{background:var(--hw);color:#3a2c05}
+.l{font-family:'Cormorant Garamond',serif;text-transform:uppercase;letter-spacing:.26em;font-size:14px;font-weight:700;color:var(--deep);margin-top:28px}
+.t{font-family:'Cormorant Garamond',serif;font-size:clamp(23px,4.5vw,30px);font-weight:700;margin-top:36px;line-height:1.15}
+.s{font-weight:600;font-size:18px;color:var(--deep);margin-top:18px}
+.h{font-family:'Cormorant Garamond',serif;font-size:21px;font-weight:600;font-style:italic;margin-top:16px}
+.b{font-size:18px;margin:10px 0;text-align:justify}
+.v{font-size:17px;margin:6px 0;padding-left:14px;border-left:1px solid var(--line)}
+.q{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(20px,3.6vw,25px);line-height:1.4;color:var(--deep);text-align:center;margin:16px auto;max-width:620px}
+.d{font-size:17px;margin:7px 0}
+.aux{background:#f5ebcd;border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin:18px 0}
+.aux .l{margin-top:0}
+.x{display:flex;align-items:center;gap:14px;margin:42px 0 8px;color:var(--deep);font-family:'Cormorant Garamond',serif;letter-spacing:.3em;text-transform:uppercase;font-size:13px;font-weight:700}
+.x::before,.x::after{content:"";flex:1;height:1px;background:var(--line)}
+footer{text-align:center;margin-top:50px;color:var(--soft);font-size:13px;font-style:italic}
+@media(max-width:520px){.status{width:100%;margin-left:0}.b{text-align:left}}
+</style>
+</head>
+<body>
+<div class="bar"><div class="bi">
+<button id="play" class="btn p">▶ Ouvir</button>
+<button id="pause" class="btn" disabled>⏸ Pausar</button>
+<button id="stop" class="btn" disabled>⏹ Parar</button>
+<div class="ctl">Velocidade <input id="rate" type="range" min="0.6" max="1.4" step="0.05" value="0.95"><span id="rv">0.95×</span></div>
+<div class="ctl">Voz <select id="voice"></select></div>
+<div class="status" id="status">Toque em “Ouvir” ou clique em qualquer trecho.</div>
+</div></div>
+<div class="wrap">
+<header><div class="kicker">Lição 10</div><div class="date">6 de Dezembro de 2026</div>
+<h1>O Cântico de Moisés: Advertência e Esperança</h1>
+<p class="hint">Clique em qualquer parágrafo para a leitura começar a partir dele.</p>
+<p class="app"><a href="https://play.google.com/store/apps/details?id=com.edumaster.harpacrista2&hl=pt_BR" target="_blank" rel="noopener">📱 Harpa Cristã Assembleia de Deus para Android</a></p></header>
+<div id="reader"></div>
+<footer>Lições Bíblicas — Adultos · Leitor de áudio acessível</footer>
+</div>
+<script>
+/* t: l=rótulo, h=cabeçalho de versículos, b=corpo, v=versículo, d=leitura diária, s=subtítulo, t=tópico, q=citação, x=divisor, a=auxílio */
+const DATA=[
+{t:'b',x:'Para receber notificações, instale o aplicativo Harpa Cristã Assembleia de Deus para Android, disponível na loja Google Play.'},
+{t:'l',x:'Lição dez.'},
+{t:'h',x:'O Cântico de Moisés: Advertência e Esperança.'},
+{t:'b',x:'Seis de dezembro de dois mil e vinte e seis.'},
+
+{t:'l',x:'Texto Áureo.'},
+{t:'q',x:'“Ele é a Rocha cuja obra é perfeita, porque todos os seus caminhos juízo são; Deus é a verdade, e não há nele injustiça; justo e reto é.” Deuteronômio, capítulo 32, versículo 4.'},
+
+{t:'l',x:'Verdade Prática.'},
+{t:'b',x:'O cântico de Moisés revela que o Senhor Deus é justo no juízo, misericordioso na restauração e requer fidelidade do seu povo.'},
+
+{t:'l',x:'Leitura Diária.'},
+{t:'d',x:'Segunda. Deuteronômio, capítulo 32, versículo 4; e Salmos, capítulo 18, versículo 30. Deus é perfeito e justo em todos os seus caminhos.'},
+{t:'d',x:'Terça. Deuteronômio, capítulo 32, versículos 5 e 6; e Provérbios, capítulo 1, versículo 7. A infidelidade humana diante da fidelidade divina.'},
+{t:'d',x:'Quarta. Deuteronômio, capítulo 32, versículo 7; e Salmos, capítulo 103, versículo 2. Recordando os benefícios e a bondade de Deus.'},
+{t:'d',x:'Quinta. Deuteronômio, capítulo 32, versículos 13, 14 e 18; e Mateus, capítulo 13, versículo 22. O perigo da prosperidade sem vigilância espiritual.'},
+{t:'d',x:'Sexta. Deuteronômio, capítulo 32, versículo 21; e Hebreus, capítulo 12, versículo 6. A disciplina divina como expressão de justiça.'},
+{t:'d',x:'Sábado. Deuteronômio, capítulo 32, versículo 43; e Romanos, capítulo 3, versículo 26. A misericórdia de Deus e a esperança da redenção.'},
+
+{t:'l',x:'Leitura Bíblica em Classe.'},
+{t:'h',x:'Deuteronômio, capítulo 32, versículos 1 a 4, 7 a 9, e 36 a 40.'},
+{t:'v',x:'Versículo 1. Inclinai os ouvidos, ó céus, e falarei; e ouça a terra as palavras da minha boca.'},
+{t:'v',x:'Versículo 2. Goteje a minha doutrina como a chuva, destile o meu dito como o orvalho, como chuvisco sobre a erva e como gotas de água sobre a relva.'},
+{t:'v',x:'Versículo 3. Porque apregoarei o nome do Senhor; dai grandeza a nosso Deus.'},
+{t:'v',x:'Versículo 4. Ele é a Rocha cuja obra é perfeita, porque todos os seus caminhos juízo são; Deus é a verdade, e não há nele injustiça; justo e reto é.'},
+{t:'v',x:'Versículo 7. Lembra-te dos dias da antiguidade, atenta para os anos de muitas gerações; pergunta a teu pai, e ele te informará, aos teus anciãos, e eles to dirão.'},
+{t:'v',x:'Versículo 8. Quando o Altíssimo distribuía as heranças às nações, quando dividia os filhos de Adão uns dos outros, pôs os termos dos povos, conforme o número dos filhos de Israel.'},
+{t:'v',x:'Versículo 9. Porque a porção do Senhor é o seu povo; Jacó é a parte da sua herança.'},
+{t:'v',x:'Versículo 36. Porque o Senhor fará justiça ao seu povo e se arrependerá pelos seus servos, quando vir que o seu poder se foi e não há fechado nem desamparado.'},
+{t:'v',x:'Versículo 37. Então, dirá: Onde estão os seus deuses, a rocha em quem confiavam,'},
+{t:'v',x:'Versículo 38. de cujos sacrifícios comiam a gordura e de cujas libações bebiam o vinho? Levantem-se e vos ajudem, para que haja para vós escondedouro.'},
+{t:'v',x:'Versículo 39. Vede, agora, que eu, eu o sou, e mais nenhum deus comigo; eu mato e eu faço viver; eu firo e eu saro; e ninguém há que escape da minha mão.'},
+{t:'v',x:'Versículo 40. Porque levantarei a minha mão aos céus e direi: Eu vivo para sempre.'},
+{t:'b',x:'Hinos sugeridos: quarenta e sete, duzentos e cinco, e quatrocentos e cinquenta e nove, da Harpa Cristã.'},
+
+{t:'x',x:'Plano de Aula'},
+{t:'s',x:'1. Introdução.'},
+{t:'b',x:'Em Deuteronômio, capítulo 32, Moisés apresenta um cântico que resume a história espiritual de Israel e revela aspectos centrais do caráter divino. Ao mesmo tempo que exalta a perfeição, a justiça e a fidelidade de Deus, o texto denuncia a infidelidade do povo e as consequências da desobediência. Contudo, o cântico não termina no juízo, mas na esperança, destacando a misericórdia do Senhor que restaura os que se voltam para Ele em arrependimento e fé.'},
+
+{t:'s',x:'2. Apresentação da Lição.'},
+{t:'b',x:'Objetivos da Lição. Primeiro, enfatizar a perfeição divina em contraste com a infidelidade humana. Segundo, esclarecer as consequências espirituais da desobediência ao Senhor. Terceiro, apontar a misericórdia de Deus como fundamento da esperança redentora.'},
+{t:'b',x:'Motivação. Deus permanece justo nos seus juízos e misericordioso na sua graça. O Cântico de Moisés convida-nos a refletir sobre os perigos da infidelidade, a importância da obediência e a esperança da restauração. Nesta lição, percebemos como essas verdades continuam relevantes para a vida cristã nos dias atuais.'},
+{t:'b',x:'Sugestão de Método. Sugerimos que inicie a aula escrevendo na lousa a palavra Esperança. Em seguida, pergunte à classe: É possível manter a esperança mesmo após falhas e momentos de disciplina? Ouça brevemente as respostas e explique que essa é uma das grandes mensagens do Cântico de Moisés. Mostre que, embora Deuteronômio, capítulo 32, apresente as consequências da infidelidade de Israel, o capítulo também revela a misericórdia de Deus e a sua disposição em restaurar o povo. Essa reflexão contextualiza os alunos e os preparará para compreender a mensagem da lição.'},
+
+{t:'s',x:'3. Conclusão da Lição.'},
+{t:'b',x:'Aplicação. O Cântico de Moisés ensina que Deus permanece perfeito, justo e fiel mesmo quando o seu povo falha. A principal aplicação é cultivar uma vida de gratidão, obediência e vigilância espiritual, confiar na misericórdia divina e evitar que as bênçãos recebidas afastem-nos do Senhor.'},
+
+{t:'s',x:'4. Subsídio ao Professor.'},
+{t:'b',x:'Revista Ensinador Cristão. Vale a pena conhecer essa revista que traz reportagens, artigos, entrevistas e subsídios de apoio às Lições Bíblicas Adultos. Na edição 107, página 41, você encontrará um subsídio especial para esta lição.'},
+{t:'b',x:'Auxílios Especiais. Ao fim do tópico, você encontrará auxílios que darão suporte na preparação de sua aula. Primeiro, o texto O Livro da Lembrança, localizado após o primeiro tópico, auxilia na reflexão sobre a importância de recordar os atos de Deus, característica presente no cântico de Moisés, e permanecer firme na fé e na obediência à sua Palavra. Segundo, o texto As Consequências da Desobediência, localizado ao fim do segundo tópico, contribui para a compreensão dos efeitos espirituais da infidelidade e da necessidade de perseverar em submissão ao Senhor.'},
+
+{t:'x',x:'Comentário'},
+{t:'l',x:'Introdução.'},
+{t:'b',x:'Esta lição, baseada em Deuteronômio, capítulo 32, versículos 1 a 43, mostra como Moisés exorta Israel por meio de um cântico que harmoniza a justiça e a misericórdia de Deus. À semelhança dos tratados do Antigo Oriente, reúne caráter testemunhal e judicial, mas vai além ao incluir restauração após o juízo.'},
+{t:'b',x:'Diferentemente dos acordos humanos, possui natureza espiritual e pedagógica, visando ensinar e conduzir à reflexão. Essa estrutura influenciaria os profetas, que retomariam o modelo judicial contra a infidelidade. Isaías, capítulo 1, versículo 2; Oseias, capítulo 4, versículo 1; e Miqueias, capítulo 6, versículo 2. Ela resume a história de Israel e atua como instrumento memorial contínuo.'},
+{t:'l',x:'Palavra-chave.'},
+{t:'b',x:'Esperança.'},
+
+{t:'t',x:'Tópico 1. A Justiça e a Perfeição de Deus.'},
+{t:'s',x:'1. Deus é a Rocha perfeita.'},
+{t:'b',x:'Antes de anunciar o juízo, Moisés exalta o caráter de Deus: o seu nome, perfeição e justiça. Deuteronômio, capítulo 32, versículos 1 a 4. A sua doutrina é comparada à chuva que vivifica a terra e que revela o poder da Palavra. Isaías, capítulo 55, versículo 10; e Salmos, capítulo 72, versículo 6. Deus é a Rocha, firme, imutável e fiel, em contraste com os falsos deuses. Deuteronômio, capítulo 32, versículo 15; e Segundo Samuel, capítulo 22, versículo 31. O seu juízo não é arbitrário, mas fundamentado na aliança, convocando céus e terra como testemunhas. Assim, o crente encontra segurança em Deus e é chamado a refletir o seu caráter em santidade e verdade. Mateus, capítulo 5, versículos 14 a 16.'},
+{t:'s',x:'2. A infidelidade do povo.'},
+{t:'b',x:'Em contraste com a perfeição divina, Israel age de forma corrupta e ingrata. Deuteronômio, capítulo 32, versículos 5 e 6. Apesar da bondade e dos feitos de Deus, rejeita o Senhor como Pai e despreza a aliança. Deuteronômio, capítulo 32, versículo 15; e Isaías, capítulo 27, versículo 11. A pergunta: Recompensais, assim, ao Senhor? Deuteronômio, capítulo 32, versículo 6. Ela revela a gravidade da infidelidade. O povo não valoriza as bênçãos recebidas e responde com desobediência. Isso demonstra que a ausência de temor conduz à corrupção espiritual. O crente é chamado a viver em reverência e a lembrar de que o temor do Senhor é o princípio da sabedoria. Provérbios, capítulo 1, versículo 7.'},
+{t:'s',x:'3. Recordando a fidelidade de Deus.'},
+{t:'b',x:'Moisés convoca o povo a lembrar-se dos atos poderosos de Deus desde os tempos antigos. Deuteronômio, capítulo 32, versículos 7 a 14. Ele escolheu Israel como herança, libertou-o do Egito e estabeleceu-o na Terra Prometida. Deuteronômio, capítulo 32, versículos 7 a 9. Apesar disso, o povo respondeu com rebeldia. A fidelidade divina permaneceu constante, mas Israel falhou em corresponder. Na Nova Aliança, o cristão deve manter viva a memória da redenção em Cristo, viver em temor, obediência e santidade e reconhecer o preço pago pela sua salvação. Primeiro Pedro, capítulo 1, versículos 15 a 19.'},
+{t:'l',x:'Sinopse 1.'},
+{t:'b',x:'Deus é perfeito e fiel; Israel falha ao esquecer-se da sua bondade e aliança.'},
+{t:'a',label:'Auxílio Bibliológico. O Livro da Lembrança.',x:'Com o foco no caráter de Deus e no seu concerto com Israel, o livro proporcionou à nova geração de israelitas os fundamentos necessários e a motivação para herdar a Terra Prometida. Sendo o livro da Segunda Lei, Deuteronômio reafirmou e resumiu o que Deus havia falado ao povo conforme registrado nos quatro livros anteriores de Moisés. Uma das principais características do livro de Deuteronômio é que ele também é chamado de Livro da Lembrança. Por todo o livro de Deuteronômio, o povo é incentivado com a frase: Lembra-te e não te esqueças. Em vez de dizer ao povo para buscar, ou descobrir, uma nova verdade, Deuteronômio exorta-os a reter e observar a verdade imutável que Deus já havia revelado. Bíblia de Estudo Pentecostal, Edição Global. Rio de Janeiro: CPAD, dois mil e vinte e um, página 300.'},
+
+{t:'t',x:'Tópico 2. A Infidelidade e as suas Consequências.'},
+{t:'s',x:'1. O cuidado divino desprezado.'},
+{t:'b',x:'O Senhor cuidou de Israel como um pai amoroso e como uma águia que protege os seus filhotes. Deuteronômio, capítulo 32, versículos 11 e 12. Ele conduziu o povo, sustentou-o e abençoou-o abundantemente na Terra Prometida. A prosperidade, contudo, levou Israel à ingratidão e à apostasia. Deuteronômio, capítulo 32, versículos 10 a 18. Jesurum, que significa correto, íntegro, é um termo carinhoso usado ironicamente para expor a rebeldia do povo. Isaías, capítulo 1, versículo 3. Israel abandonou o Deus verdadeiro, seguiu ídolos e mergulhou em decadência espiritual. O crente deve vigiar nesse sentido, pois conforto e prosperidade podem afastá-lo de Deus. Mateus, capítulo 13, versículo 22.'},
+{t:'s',x:'2. A sentença divina.'},
+{t:'b',x:'Deus executa juízo justo diante da infidelidade. Deuteronômio, capítulo 32, versículos 19 a 25. Ele esconde o seu rosto e permite que o povo colha as consequências dos seus pecados. Romanos, capítulo 1, versículos 24 a 28. A sentença é progressiva: em primeiro lugar, vem o princípio do juízo; depois, os seus efeitos: fome, guerras e destruição. Israel é entregue à própria insensatez por rejeitar o Senhor. Ainda assim, o juízo revela a justiça divina e a seriedade da aliança. Na Nova Aliança, a disciplina continua sendo a expressão do amor de Deus que conduz ao arrependimento. Hebreus, capítulo 12, versículo 6.'},
+{t:'s',x:'3. A misericórdia que limita o juízo.'},
+{t:'b',x:'Embora o juízo fosse merecido, Deus limita a sua execução para preservar o seu Nome. Ele impede os inimigos de atribuírem a vitória à própria força e de ficarem orgulhosos de si mesmos. Assim, a misericórdia atua mesmo no contexto da disciplina. Deuteronômio, capítulo 32, versículos 26 e 27. Deus não abandona completamente o seu povo, pois a sua fidelidade está ligada à sua glória. Sendo assim, o crente aprende que viver em santidade honra o Nome do Senhor e evita escândalo. Deus corrige, mas também guarda e sustenta os que lhe pertencem. Filipenses, capítulo 2, versículo 15.'},
+{t:'l',x:'Sinopse 2.'},
+{t:'b',x:'A infidelidade de Israel traz disciplina, mas a misericórdia de Deus limita o juízo.'},
+{t:'a',label:'Auxílio Bibliológico. As Consequências da Desobediência.',x:'Israel não precisava passar 40 anos a caminho da Terra Prometida. Deus sentenciou seu povo a peregrinar no deserto porque ele rejeitou o seu amor, rebelou-se contra a sua autoridade, ignorou seus mandamentos para uma vida correta e escolheu quebrar o acordo. Em suma, Israel desobedeceu a Deus. Costumamos dificultar a jornada da vida mais do que o necessário por causa da desobediência. Aceite o amor de Deus, leia e siga os seus mandamentos e permaneça fiel a Ele em qualquer situação. Você descobrirá que a sua vida será menos complicada e mais compensadora. Bíblia de Estudo Aplicação Pessoal. Rio de Janeiro: CPAD, dois mil e três, página 234.'},
+
+{t:'t',x:'Tópico 3. A Esperança na Misericórdia Divina.'},
+{t:'s',x:'1. A intervenção graciosa de Deus.'},
+{t:'b',x:'Quando Israel chega ao limite, o Senhor intervém com compaixão. Deuteronômio, capítulo 32, versículos 36 a 38. O termo hebraico nicham expressa compaixão, consolo, pesar e misericórdia. Deus não se engana ao julgar, mas compadece-se diante da fraqueza do povo. Êxodo, capítulo 32, versículo 14. Por isso, Israel reconhece a inutilidade dos ídolos, pois estes foram incapazes de salvá-lo. Dessa forma, Deus demonstra ser o único Senhor da vida. Na Nova Aliança, essa verdade cumpre-se em Cristo, que perdoa e restaura os que se arrependem. Hebreus, capítulo 4, versículos 15 e 16.'},
+{t:'s',x:'2. Só o Senhor é Deus.'},
+{t:'b',x:'Deus afirma a sua soberania absoluta: somente Ele tem poder sobre a vida, a morte e a história. Deuteronômio, capítulo 32, versículos 39 a 42. Ele fere, cura e executa justiça contra os inimigos. Não há outro Deus além dEle. Essa declaração confronta a idolatria e reafirma o domínio divino. O crente é chamado a confiar plenamente no Senhor e a reconhecer que a sua segurança não está em recursos humanos, mas no Deus soberano. Viver pela fé, portanto, é descansar na ação daquEle que governa todas as coisas. Salmos, capítulo 125, versículo 1.'},
+{t:'s',x:'3. A alegria do povo redimido.'},
+{t:'b',x:'O cântico culmina em louvor e esperança. Deuteronômio, capítulo 32, versículo 43. Deus redime o seu povo, executa justiça contra os inimigos e manifesta a sua misericórdia. As nações são convocadas a alegrar-se, pois a salvação foi operada pelo Senhor. Gênesis, capítulo 12, versículo 3. A alegria de Israel nasce desta ação divina: justiça, perdão e restauração. As Escrituras revelam que Deus é justo e justificador. Romanos, capítulo 3, versículo 26. O crente, portanto, encontra esperança na obra redentora de Deus e vive em gratidão e confiança na sua graça.'},
+{t:'l',x:'Sinopse 3.'},
+{t:'b',x:'Deus restaura o seu povo, revela a sua soberania e oferece esperança aos remidos.'},
+
+{t:'x',x:'Conclusão'},
+{t:'b',x:'O Cântico de Moisés reafirma os termos da aliança e revela o caráter de Deus: justo no juízo e misericordioso na restauração. Ele chama o povo à fidelidade e à vigilância. Para o cristão, permanece o ensino: viver em temor, obediência e confiança, sabendo que Deus é a Rocha perfeita que julga com justiça, mas salva pela graça.'},
+
+{t:'x',x:'Revisando o Conteúdo'},
+{t:'s',x:'Pergunta 1.'},
+{t:'b',x:'Como Moisés descreve o caráter de Deus no início do cântico? Moisés exalta o caráter de Deus: seu nome, perfeição e justiça. Deuteronômio, capítulo 32, versículos 1 a 4.'},
+{t:'s',x:'Pergunta 2.'},
+{t:'b',x:'O que a lição revela sobre a atitude de Israel diante da bondade de Deus? Israel age de forma corrupta e ingrata. Deuteronômio, capítulo 32, versículos 5 e 6. Apesar da bondade e dos feitos de Deus, rejeita o Senhor como Pai e despreza a aliança. Deuteronômio, capítulo 32, versículo 15; e Isaías, capítulo 27, versículo 11.'},
+{t:'s',x:'Pergunta 3.'},
+{t:'b',x:'Como a sentença divina é descrita no texto da lição? A sentença é progressiva: em primeiro lugar, vem o princípio do juízo; depois, os seus efeitos: fome, guerras e destruição. Israel é entregue à própria insensatez por rejeitar o Senhor.'},
+{t:'s',x:'Pergunta 4.'},
+{t:'b',x:'O que a intervenção graciosa de Deus revela sobre o significado do termo hebraico nicham? O termo hebraico nicham expressa compaixão, consolo, pesar e misericórdia. Deus não se engana ao julgar, mas se compadece diante da fraqueza do povo. Êxodo, capítulo 32, versículo 14.'},
+{t:'s',x:'Pergunta 5.'},
+{t:'b',x:'Quais elementos da ação divina fundamentam a alegria de Israel? A alegria de Israel nasce dessa ação divina: justiça, perdão e restauração.'}
+];
+
+const reader=document.getElementById('reader'),segs=[];
+const CL={l:'l',h:'h',b:'b',v:'v',d:'d',s:'s',t:'t',q:'q'};
+function tok(el,text){let pos=0;text.split(/(\s+)/).forEach(p=>{if(!p)return;if(/^\s+$/.test(p)){el.appendChild(document.createTextNode(p))}else{const w=document.createElement('span');w.className='w';w.textContent=p;w.dataset.s=pos;w.dataset.e=pos+p.length;el.appendChild(w)}pos+=p.length})}
+function seg(cls,text,parent){const e=document.createElement('div');e.className='seg '+cls;e.tabIndex=0;tok(e,text);(parent||reader).appendChild(e);segs.push(e);return e}
+DATA.forEach(i=>{
+ if(i.t==='x'){const d=document.createElement('div');d.className='x';d.textContent=i.x;reader.appendChild(d);return}
+ if(i.t==='a'){const b=document.createElement('div');b.className='aux';reader.appendChild(b);seg('l',i.label,b);seg('b',i.x,b).style.fontStyle='italic';return}
+ seg(CL[i.t],i.x);
+});
+
+const synth=window.speechSynthesis;let voices=[],cur=0,stopped=true;
+const $=id=>document.getElementById(id);
+const play=$('play'),pause=$('pause'),stop=$('stop'),rate=$('rate'),vsel=$('voice'),st=$('status');
+if(!synth){st.textContent='Seu navegador não suporta leitura em voz alta. Tente Chrome, Edge ou Safari.';play.disabled=true}
+function loadVoices(){voices=synth.getVoices();const pt=voices.filter(v=>/pt/i.test(v.lang)),list=pt.length?pt:voices;vsel.innerHTML='';list.forEach(v=>{const o=document.createElement('option');o.value=v.name;o.textContent=v.name+' ['+v.lang+']';vsel.appendChild(o)});const br=list.find(v=>/pt.?br/i.test(v.lang));if(br)vsel.value=br.name}
+if(synth){loadVoices();synth.onvoiceschanged=loadVoices}
+const clearHL=e=>e&&e.querySelectorAll('.w.on').forEach(w=>w.classList.remove('on'));
+function clearAll(){segs.forEach(s=>{s.classList.remove('active');clearHL(s)})}
+function speak(i){
+ if(i>=segs.length){finish('Leitura concluída.');return}
+ cur=i;const el=segs[i];clearAll();el.classList.add('active');el.scrollIntoView({behavior:'smooth',block:'center'});
+ const u=new SpeechSynthesisUtterance(el.textContent.trim());
+ const v=voices.find(x=>x.name===vsel.value);if(v)u.voice=v;u.lang=(v&&v.lang)||'pt-BR';u.rate=parseFloat(rate.value);
+ const ws=[...el.querySelectorAll('.w')];
+ u.onboundary=e=>{clearHL(el);const h=ws.find(w=>e.charIndex<+w.dataset.e);if(h)h.classList.add('on')};
+ u.onend=()=>{clearHL(el);if(!stopped)speak(i+1)};
+ u.onerror=()=>{if(!stopped)speak(i+1)};
+ st.textContent='Lendo… trecho '+(i+1)+' de '+segs.length;synth.speak(u);
+}
+function start(i){stopped=false;synth.cancel();play.disabled=true;pause.disabled=false;stop.disabled=false;pause.textContent='⏸ Pausar';speak(i)}
+function finish(m){stopped=true;clearAll();play.disabled=false;pause.disabled=true;stop.disabled=true;st.textContent=m;cur=0}
+play.onclick=()=>start(cur);
+pause.onclick=()=>{if(synth.paused){synth.resume();pause.textContent='⏸ Pausar';st.textContent='Retomando…'}else{synth.pause();pause.textContent='▶ Continuar';st.textContent='Pausado.'}};
+stop.onclick=()=>{stopped=true;synth.cancel();finish('Parado.')};
+rate.oninput=()=>$('rv').textContent=parseFloat(rate.value).toFixed(2)+'×';
+segs.forEach((el,i)=>{const go=()=>start(i);el.addEventListener('click',go);el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}})});
+window.addEventListener('beforeunload',()=>{try{synth.cancel()}catch(e){}});
+</script>
+</body>
+</html>
