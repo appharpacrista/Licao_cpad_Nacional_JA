@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lição 13 — Cristo, o Cumprimento de Deuteronômio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,500&family=Spectral:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#f4ecd8;--paper:#fbf6e9;--ink:#2b2417;--ink-soft:#5b5236;--gold:#a87f2e;--gold-deep:#7a5a16;--line:#d8c9a3;--hl-seg:#f6e4ad;--hl-word:#e2b53d;--shadow:rgba(80,60,20,.18);}
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{background:radial-gradient(circle at 18% 12%,#fbf3df 0%,transparent 55%),radial-gradient(circle at 85% 80%,#efe3c4 0%,transparent 50%),var(--bg);color:var(--ink);font-family:'Spectral',Georgia,serif;line-height:1.7;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:780px;margin:0 auto;padding:0 22px 140px;}
+  .bar{position:sticky;top:0;z-index:50;background:linear-gradient(180deg,#fbf6e9 70%,rgba(251,246,233,.92));border-bottom:1px solid var(--line);backdrop-filter:blur(6px);box-shadow:0 6px 18px -10px var(--shadow);}
+  .bar-inner{max-width:780px;margin:0 auto;padding:12px 22px;display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;}
+  .btn{font-family:'Spectral',serif;font-size:15px;cursor:pointer;border:1px solid var(--gold);background:var(--paper);color:var(--gold-deep);padding:8px 16px;border-radius:999px;display:inline-flex;align-items:center;gap:7px;transition:all .18s ease;letter-spacing:.02em;}
+  .btn:hover{background:var(--gold);color:#fff;}
+  .btn.primary{background:var(--gold);color:#fff;border-color:var(--gold);}
+  .btn.primary:hover{background:var(--gold-deep);}
+  .btn:disabled{opacity:.4;cursor:default;background:var(--paper);color:var(--ink-soft);}
+  .ctl{display:flex;align-items:center;gap:7px;font-size:13px;color:var(--ink-soft);}
+  select,input[type=range]{accent-color:var(--gold);font-family:inherit;}
+  select{border:1px solid var(--line);background:var(--paper);border-radius:8px;padding:5px 8px;color:var(--ink);font-size:13px;max-width:170px;}
+  input[type=range]{width:108px;}
+  .spd{min-width:34px;text-align:right;font-variant-numeric:tabular-nums;}
+  .status{margin-left:auto;font-size:12.5px;color:var(--ink-soft);font-style:italic;}
+  header.head{text-align:center;padding:34px 0 8px;}
+  .kicker{font-family:'Cormorant Garamond',serif;letter-spacing:.42em;text-transform:uppercase;font-size:14px;color:var(--gold-deep);font-weight:600;}
+  .date{font-style:italic;color:var(--ink-soft);font-size:15px;margin-top:6px;}
+  h1.title{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:clamp(34px,7vw,54px);line-height:1.05;margin:14px 0 6px;color:var(--ink);}
+  .rule{width:70px;height:2px;background:var(--gold);margin:18px auto;border:none;position:relative;}
+  .rule::before,.rule::after{content:"";position:absolute;top:50%;width:5px;height:5px;background:var(--gold);border-radius:50%;transform:translateY(-50%);}
+  .rule::before{left:-12px;} .rule::after{right:-12px;}
+  .seg{cursor:pointer;border-radius:8px;padding:3px 8px;margin:0 -8px;transition:background .15s ease;scroll-margin-top:120px;}
+  .seg:hover{background:#f1e6c5;}
+  .seg:focus-visible{outline:2px solid var(--gold);}
+  .seg.active{background:var(--hl-seg);box-shadow:inset 3px 0 0 var(--gold);}
+  .w{border-radius:4px;transition:background .08s linear,color .08s linear;padding:0 1px;}
+  .w.spoken{background:var(--hl-word);color:#3a2c05;}
+  .label{font-family:'Cormorant Garamond',serif;text-transform:uppercase;letter-spacing:.26em;font-size:14px;font-weight:700;color:var(--gold-deep);margin-top:30px;margin-bottom:4px;}
+  .topic{font-family:'Cormorant Garamond',serif;font-size:clamp(23px,4.5vw,30px);font-weight:700;color:var(--ink);margin-top:38px;margin-bottom:6px;line-height:1.15;}
+  .subtopic{font-family:'Spectral',serif;font-weight:600;font-size:18px;color:var(--gold-deep);margin-top:20px;margin-bottom:2px;}
+  .versehead{font-family:'Cormorant Garamond',serif;font-size:21px;font-weight:600;color:var(--ink);margin-top:18px;margin-bottom:8px;font-style:italic;}
+  .body{font-size:18px;margin-top:11px;margin-bottom:11px;text-align:justify;}
+  .verse{font-size:17px;margin-top:6px;margin-bottom:6px;padding-left:14px;border-left:1px solid var(--line);}
+  .quote{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(20px,3.6vw,25px);line-height:1.4;color:var(--gold-deep);text-align:center;margin:16px auto;max-width:620px;}
+  .aux{background:linear-gradient(180deg,#f7eed4,#f3e8c8);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:18px 0;}
+  .aux .label{margin-top:0;}
+  .daily{font-size:17px;margin-top:7px;margin-bottom:7px;}
+  .hint{text-align:center;font-style:italic;color:var(--ink-soft);font-size:14px;margin:6px 0 26px;}
+  .sec-divider{display:flex;align-items:center;gap:14px;margin:42px 0 8px;color:var(--gold);}
+  .sec-divider::before,.sec-divider::after{content:"";flex:1;height:1px;background:var(--line);}
+  .sec-divider .seg{margin:0;font-family:'Cormorant Garamond',serif;letter-spacing:.3em;text-transform:uppercase;font-size:13px;font-weight:700;color:var(--gold-deep);}
+  footer{text-align:center;margin-top:50px;color:var(--ink-soft);font-size:13px;font-style:italic;}
+  @media(max-width:520px){.status{width:100%;margin-left:0;text-align:left;}.body{text-align:left;}}
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <div class="bar-inner">
+    <button id="play" class="btn primary">▶ Ouvir</button>
+    <button id="pause" class="btn" disabled>⏸ Pausar</button>
+    <button id="stop" class="btn" disabled>⏹ Parar</button>
+    <div class="ctl">Velocidade
+      <input id="rate" type="range" min="0.6" max="1.4" step="0.05" value="0.95">
+      <span class="spd" id="rateVal">0.95×</span>
+    </div>
+    <div class="ctl">Voz <select id="voice"></select></div>
+    <div class="status" id="status">Toque em “Ouvir” ou clique em qualquer trecho.</div>
+  </div>
+</div>
+
+<div class="wrap">
+  <header class="head">
+    <div class="kicker">Lição 13</div>
+    <div class="date">27 de Dezembro de 2026</div>
+    <h1 class="title">Cristo, o Cumprimento de Deuteronômio</h1>
+    <hr class="rule">
+    <p class="hint">Clique em qualquer parágrafo para a leitura começar a partir dele.</p>
+  </header>
+  <div id="reader"></div>
+  <footer>Lições Bíblicas — Adultos · Leitor de áudio acessível</footer>
+</div>
+
+<script>
+const DATA = [
+ {t:'label', x:'Lição 13.'},
+ {t:'versehead', x:'Cristo, o Cumprimento de Deuteronômio.'},
+ {t:'body', x:'Vinte e sete de dezembro de dois mil e vinte e seis.'},
+
+ {t:'label', x:'Texto Áureo.'},
+ {t:'quote', x:'"Ele, porém, respondendo, disse: Está escrito: Nem só de pão viverá o homem, mas de toda a palavra que sai da boca de Deus." Mateus, capítulo 4, versículo 4.'},
+ {t:'label', x:'Verdade Prática.'},
+ {t:'body', x:'Em Cristo, Deuteronômio revela que a obediência à Palavra conduz o crente à verdadeira vida.'},
+
+ {t:'label', x:'Leitura Diária.'},
+ {t:'daily', x:'Segunda. Deuteronômio, capítulo 8, versículo 3; e Mateus, capítulo 4, versículo 4. A Palavra sustenta a vida do crente.'},
+ {t:'daily', x:'Terça. Deuteronômio, capítulo 6, versículo 13; e Mateus, capítulo 4, versículo 10. Somente Deus deve ser adorado.'},
+ {t:'daily', x:'Quarta. Deuteronômio, capítulo 18, versículo 15; e Atos, capítulo 3, versículo 22. Cristo, o Profeta prometido.'},
+ {t:'daily', x:'Quinta. Deuteronômio, capítulo 4, versículos 1 e 2; e Mateus, capítulo 5, versículo 17. Jesus cumpriu plenamente a Lei.'},
+ {t:'daily', x:'Sexta. Deuteronômio, capítulo 8, versículo 2; e Lucas, capítulo 22, versículo 19. A memória fortalece a fé.'},
+ {t:'daily', x:'Sábado. Deuteronômio, capítulo 30, versículos 15 e 16; e João, capítulo 10, versículo 10. A obediência conduz à verdadeira vida.'},
+
+ {t:'label', x:'Leitura Bíblica em Classe.'},
+ {t:'body', x:'Deuteronômio, capítulo 6, versículos 4 a 6; e capítulo 8, versículos 2 e 3. Mateus, capítulo 4, versículos 1 a 4; e capítulo 22, versículos 37 e 38.'},
+ {t:'versehead', x:'Deuteronômio, capítulo 6.'},
+ {t:'verse', x:'Versículo 4. Ouve, Israel, o Senhor, nosso Deus, é o único Senhor.'},
+ {t:'verse', x:'Versículo 5. Amarás, pois, o Senhor, teu Deus, de todo o teu coração, e de toda a tua alma, e de todo o teu poder.'},
+ {t:'verse', x:'Versículo 6. E estas palavras que hoje te ordeno estarão no teu coração.'},
+ {t:'versehead', x:'Deuteronômio, capítulo 8.'},
+ {t:'verse', x:'Versículo 2. E te lembrarás de todo o caminho pelo qual o Senhor, teu Deus, te guiou no deserto estes quarenta anos, para te humilhar, para te tentar, para saber o que estava no teu coração, se guardarias os seus mandamentos ou não.'},
+ {t:'verse', x:'Versículo 3. E te humilhou, e te deixou ter fome, e te sustentou com o maná, que tu não conheceste, nem teus pais o conheceram, para te dar a entender que o homem não viverá só de pão, mas que de tudo o que sai da boca do Senhor viverá o homem.'},
+ {t:'versehead', x:'Mateus, capítulo 4.'},
+ {t:'verse', x:'Versículo 1. Então, foi conduzido Jesus pelo Espírito ao deserto, para ser tentado pelo diabo.'},
+ {t:'verse', x:'Versículo 2. E, tendo jejuado quarenta dias e quarenta noites, depois teve fome.'},
+ {t:'verse', x:'Versículo 3. E, chegando-se a ele o tentador, disse: Se tu és o Filho de Deus, manda que estas pedras se tornem em pães.'},
+ {t:'verse', x:'Versículo 4. Ele, porém, respondendo, disse: Está escrito: Nem só de pão viverá o homem, mas de toda a palavra que sai da boca de Deus.'},
+ {t:'versehead', x:'Mateus, capítulo 22.'},
+ {t:'verse', x:'Versículo 37. E Jesus disse-lhe: Amarás o Senhor, teu Deus, de todo o teu coração, e de toda a tua alma, e de todo o teu pensamento.'},
+ {t:'verse', x:'Versículo 38. Este é o primeiro e grande mandamento.'},
+ {t:'body', x:'Hinos sugeridos: trezentos e vinte e dois, trezentos e trinta, e quinhentos e seis, da Harpa Cristã.'},
+
+ {t:'divider', x:'Plano de Aula.'},
+ {t:'subtopic', x:'1. Introdução.'},
+ {t:'body', x:'Ao longo deste trimestre, acompanhamos os discursos de Moisés e os princípios fundamentais de Deuteronômio. Nesta última lição, veremos que os seus ensinamentos encontram pleno cumprimento em Jesus Cristo. Ao enfrentar as tentações, interpretar a Lei e revelar o verdadeiro sentido da obediência, nosso Senhor demonstrou que toda a Escritura aponta para Ele. Assim, estudaremos como Deuteronômio permanece atual, fortalecendo a fé, a obediência e o compromisso do cristão com a Palavra de Deus.'},
+ {t:'subtopic', x:'2. Apresentação da Lição.'},
+ {t:'body', x:'Objetivos da Lição. Primeiro, correlacionar as citações de Deuteronômio às tentações de Jesus. Segundo, interpretar o cumprimento da Lei e das profecias na pessoa de Cristo. Terceiro, aplicar os ensinos de Deuteronômio à vida cristã contemporânea.'},
+ {t:'body', x:'Motivação. Ao concluir o estudo de Deuteronômio, descobriremos que os seus ensinamentos apontam para Jesus Cristo. Esta lição mostra-nos como o Senhor valorizou as Escrituras, cumpriu a Lei e revelou o caminho da verdadeira vida. Incentive os alunos a estudarem com atenção e a perceberem que toda a Palavra de Deus permanece atual, poderosa e transformadora.'},
+ {t:'body', x:'Sugestão de Método. Para introduzir a última lição do trimestre, desenhe uma linha do tempo na lousa com os principais temas estudados: aliança, obediência, amor, bênçãos, escolhas, sucessão, esperança e legado. Convide os alunos a recordarem o ensino central de cada lição. Em seguida, apresente a Lição 13 como a grande síntese do trimestre, mostrando que todos esses temas encontram o seu pleno significado em Jesus Cristo. Conclua perguntando: O que aprendemos sobre Cristo ao estudar Deuteronômio? Destaque que toda a Escritura aponta para o Salvador e continua transformando vidas hoje.'},
+ {t:'subtopic', x:'3. Conclusão da Lição.'},
+ {t:'body', x:'Aplicação. Deuteronômio aponta para Cristo, que cumpriu a Lei, venceu as tentações pela Palavra e revelou o verdadeiro sentido da obediência. A principal aplicação desta lição é desenvolver uma vida fundamentada nas Escrituras e responder ao amor de Deus com fé, fidelidade e prática diária da sua Palavra.'},
+ {t:'subtopic', x:'4. Subsídio ao Professor.'},
+ {t:'body', x:'Revista Ensinador Cristão. Vale a pena conhecer essa revista que traz reportagens, artigos, entrevistas e subsídios de apoio às Lições Bíblicas Adultos. Na edição 107, página 42, você encontrará um subsídio especial para esta lição.'},
+ {t:'body', x:'Auxílios Especiais. Ao fim do tópico, você encontrará auxílios que darão suporte na preparação de sua aula. Primeiro, o texto Cumprimento no Período do Novo Testamento, localizado após o primeiro tópico, auxilia na reflexão sobre a autoridade de Deuteronômio no ministério de Jesus e a sua relevância para o Novo Testamento. Segundo, o texto Cumprindo Toda a Justiça, localizado ao fim do segundo tópico, contribui para a compreensão de como Cristo cumpriu perfeitamente a vontade de Deus, realizando aquilo que o Antigo Testamento anunciava a seu respeito.'},
+
+ {t:'divider', x:'Comentário.'},
+ {t:'label', x:'Introdução.'},
+ {t:'body', x:'Abordaremos nesta última lição o livro de Deuteronômio em conexão com o Evangelho de Mateus. Em Deuteronômio, os discursos de Moisés enfatizam a obediência aos mandamentos divinos e revelam princípios que ecoam no Novo Testamento. No Evangelho de Mateus, capítulo 4, versículos 1 a 11, ao ser tentado no deserto, Jesus cita Deuteronômio para vencer Satanás, o que evidencia a autoridade eterna da Palavra de Deus. Salmo 119, versículo 89. Dessa forma, o ensino do apóstolo Paulo confirma que toda a Escritura é inspirada por Deus e útil para ensinar, corrigir e instruir o crente. Segunda Carta a Timóteo, capítulo 3, versículo 16.'},
+ {t:'label', x:'Palavra-chave.'},
+ {t:'body', x:'Cumprimento.'},
+
+ {t:'topic', x:'Tópico 1. A Autoridade das Escrituras no Ministério de Jesus.'},
+ {t:'subtopic', x:'1. Vencendo a primeira tentação pela Palavra.'},
+ {t:'body', x:'Para compreender a relação entre Mateus, capítulo 4, versículo 4, e Deuteronômio, capítulo 8, versículo 3, é necessário observar o contexto das duas passagens. Moisés relembra que Israel foi sustentado por Deus no deserto por meio do maná e aprendeu que a vida depende da Palavra divina. Êxodo, capítulo 16, versículos 2, 3, 12, 14 e 35. Em Mateus, capítulo 4, versículo 4, após jejuar quarenta dias, Jesus vence a tentação de Satanás ao citar Deuteronômio e mostra que nenhuma necessidade deve ser suprida fora da vontade de Deus. Salmo 119, versículo 11; e João, capítulo 6, versículo 63. O ensino presente nessas passagens é que a vida não depende apenas do alimento material, mas da obediência à Palavra de Deus.'},
+ {t:'subtopic', x:'2. Não tentarás o Senhor, teu Deus.'},
+ {t:'body', x:'O legislador de Israel relembra a atitude do povo em Massá, quando o povo questionou o cuidado e a presença de Deus por causa da falta de água. Deuteronômio, capítulo 6, versículo 16. Em vez de confiar nas promessas divinas, os israelitas tentaram arrogantemente o Senhor. Em Mateus, capítulo 4, versículo 7, Satanás usa o Salmo 91 para induzir Jesus a lançar-se do pináculo do Templo. Cristo, contudo, rejeita a tentação e ensina que não devemos pôr Deus à prova com atitudes presunçosas, pois o verdadeiro crente vive pela fé, confiando e obedecendo à Palavra do Senhor. Hebreus, capítulo 11, versículo 6; e Tiago, capítulo 1, versículo 6.'},
+ {t:'subtopic', x:'3. Adoração exclusiva ao Senhor.'},
+ {t:'body', x:'Em Deuteronômio, capítulo 6, versículo 13, no contexto do Shema, em Deuteronômio, capítulo 6, versículos 4 a 9, o Senhor ordena que Israel tema-o, sirva-o e adore-o com exclusividade. O temor ao Senhor expressava reverência, fidelidade e obediência integral à Aliança. Em Mateus, capítulo 4, versículos 8 a 10, Satanás oferece a Jesus os reinos do mundo em troca de adoração. Nosso Senhor, todavia, rejeita a tentação, cita Deuteronômio, capítulo 6, versículo 13, e reafirma que só Deus é digno de adoração e serviço. Aqui aprendemos que o cristão deve permanecer fiel ao Senhor e rejeitar toda forma de idolatria e compromisso com as trevas. Romanos, capítulo 12, versículos 1 e 2; e Apocalipse, capítulo 14, versículo 7.'},
+
+ {t:'aux', label:'Ampliando o Conhecimento. A Lei e a Nova Aliança em Cristo.', x:'A nova aliança é o plano de Deus para a salvação espiritual e um novo relacionamento com a humanidade com base na vida e sacrifício de seu Filho, Jesus Cristo, cuja obra na terra cumpriu e substituiu todas as disposições da antiga aliança. Assim, Jesus não veio abolir a Lei, mas cumpri-la plenamente, revelando seu verdadeiro sentido espiritual e conduzindo o homem à comunhão com Deus. Para ampliar mais o seu conhecimento, consulte a Bíblia de Estudo Pentecostal, Edição Global, editada pela CPAD, páginas 2312 e 2313.'},
+ {t:'label', x:'Sinopse 1.'},
+ {t:'body', x:'Jesus vence as tentações pela Palavra e confirma a sua autoridade divina.'},
+ {t:'aux', label:'Auxílio Bibliológico. Cumprimento no Período do Novo Testamento.', x:'Quando Jesus foi tentado pelo diabo, citou passagens de Deuteronômio. Mateus, capítulo 4, versículos 4, 7 e 10; Deuteronômio, capítulo 8, versículo 3; capítulo 6, versículo 16; e capítulo 6, versículo 13. Quando respondeu à pergunta a respeito do maior mandamento, em Mateus, capítulo 22, versículo 37, Jesus se referiu a Deuteronômio, capítulo 6, versículo 5. Os livros do Novo Testamento citam ou se referem a Deuteronômio aproximadamente cem vezes. Uma clara profecia a respeito do Messias, em Deuteronômio, capítulo 18, versículos 15 a 19, é mencionada duas vezes no livro de Atos: capítulo 3, versículos 22 e 23; e capítulo 7, versículo 37. Os princípios espirituais de Deuteronômio são fundamentais para a revelação do Novo Testamento. Bíblia de Estudo Pentecostal, Edição Global. Rio de Janeiro, CPAD, 2021, página 300.'},
+
+ {t:'topic', x:'Tópico 2. Jesus e o Cumprimento da Lei.'},
+ {t:'subtopic', x:'1. Jesus, o profeta semelhante a Moisés.'},
+ {t:'body', x:'Moisés anunciou que o Senhor levantaria um profeta semelhante a ele, profecia confirmada por Pedro em Atos, capítulo 3, versículo 22. Deuteronômio, capítulo 18, versículo 15. Ele foi mediador da Antiga Aliança, e Cristo veio como Mediador da Nova. Primeira Carta a Timóteo, capítulo 2, versículo 5. Jesus, porém, é superior a Moisés, pois não apenas transmitiu a Palavra, como também é o próprio Verbo encarnado. João, capítulo 1, versículo 14. Enquanto o líder de Israel falou de Deus aos homens, Jesus é o próprio Deus entre os homens. Mateus, capítulo 1, versículo 23. Por isso, nosso Senhor cumpriu plenamente a Lei e revelou a graça e a verdade divinas por meio dos seus ensinos e obras. Hebreus, capítulo 1, versículos 1 e 2.'},
+ {t:'subtopic', x:'2. Cristo: o pleno cumprimento da Lei.'},
+ {t:'body', x:'Israel foi orientado a obedecer fielmente à Lei sem acrescentar nem retirar coisa alguma dela, pois os mandamentos procediam de Deus. Deuteronômio, capítulo 4, versículos 1 e 2. Jesus declara no Evangelho de Mateus que não veio abolir a Lei e os Profetas, mas cumpri-los plenamente. Mateus, capítulo 5, versículo 17. Ele revelou o verdadeiro sentido da Lei e mostrou que ela vai além da obediência exterior, pois alcança a pureza do coração. A Lei apontava para Cristo, e a justiça divina foi plenamente satisfeita por meio dele. Gálatas, capítulo 3, versículo 24. O cristão vive agora não segundo a carne, mas pelo poder do Espírito Santo, cumprindo a perfeita lei do amor. Romanos, capítulo 8, versículos 2 e 4; e Gálatas, capítulo 5, versículo 14.'},
+ {t:'subtopic', x:'3. O amor a Deus como o maior mandamento.'},
+ {t:'body', x:'Deuteronômio, capítulo 6, versículo 5, ligado a Mateus, capítulo 22, versículo 37, revela que o amor a Deus ocupa o centro da vida espiritual. No Shema, esse amor envolve todo o ser, coração, alma, força e entendimento, e expressa devoção exclusiva e obediência sincera ao Senhor. Ao citar essa passagem, Jesus reafirma que o maior mandamento é amar a Deus plenamente e acrescenta a ideia do entendimento, mostrando que a fé também envolve consciência e reflexão. Marcos, capítulo 12, versículo 30; e Lucas, capítulo 10, versículo 27. Nosso Senhor, portanto, ensina que o verdadeiro amor a Deus deve alcançar mente, emoções e vontade, tornando-se a base da vida cristã. Romanos, capítulo 12, versículos 1 e 2; e Primeira Carta aos Coríntios, capítulo 13, versículos 1 a 3.'},
+ {t:'label', x:'Sinopse 2.'},
+ {t:'body', x:'Cristo cumpre a Lei e revela plenamente a graça e a verdade de Deus.'},
+ {t:'aux', label:'Auxílio Bibliológico. Cumprindo Toda a Justiça.', x:'Jesus foi batizado por João pelas seguintes razões. Primeiro, para cumprir toda a justiça, conforme o versículo 15. Confira Levítico, capítulo 16, versículo 4; e Gálatas, capítulo 4, versículos 4 e 5. Cristo, através do batismo, reconheceu publicamente que foi separado para os propósitos de Deus Pai e que estava preparado para cumprir todas as exigências dele. Tomados juntos, a Lei e os Profetas abrangem todo o Antigo Testamento, ou antiga aliança, que esboça o meio de Deus de manter um relacionamento com a humanidade antes de enviar a Cristo para cumprir o seu plano definitivo. O Antigo Testamento na verdade prefigura, ou prevê, tudo o que Jesus Cristo iria realizar e cumprir. Bíblia de Estudo Pentecostal, Edição Global. Rio de Janeiro, CPAD, 2021, páginas 1606 e 1612.'},
+
+ {t:'topic', x:'Tópico 3. A Importância de Deuteronômio para os Cristãos.'},
+ {t:'subtopic', x:'1. A memória como exercício espiritual.'},
+ {t:'body', x:'Deuteronômio, capítulo 8, versículo 2, revela que Israel é chamado a recordar as provações do deserto, pois elas serviram como disciplina e aprendizado de dependência de Deus. Ao recordar os feitos divinos, o povo era encorajado a confiar no Senhor e a permanecer fiel aos seus mandamentos. Em Lucas, capítulo 22, versículo 19, na instituição da Ceia do Senhor, Jesus também estabelece um memorial vivo da sua obra redentora. Embora distintos, ambos os memoriais apontam para o cuidado e a graça divina. Da mesma forma como Israel devia lembrar-se dos benefícios do Senhor, conforme o Salmo 103, versículo 2, o cristão deve recordar constantemente o sacrifício de Cristo e permanecer fiel à esperança da redenção. Primeira Carta aos Coríntios, capítulo 11, versículos 24 a 26.'},
+ {t:'subtopic', x:'2. A obediência como caminho de vida.'},
+ {t:'body', x:'O quinto livro do Pentateuco ainda apresenta Moisés apontando ao povo os caminhos da vida e da morte. Deuteronômio, capítulo 30, versículos 15 e 16. Escolher a vida significava andar em obediência aos mandamentos do Senhor em reverência e amor. Na Nova Aliança, Jesus reafirma esse princípio ao ensinar que amar a Deus é guardar a sua Palavra, não de forma legalista, mas como resposta sincera ao amor divino. Romanos, capítulo 5, versículo 8; e João, capítulo 14, versículo 15. Logo, o cristão compreende que a verdadeira fé produz obediência prática. Tiago, capítulo 1, versículo 22; e capítulo 2, versículo 26. Os que vivem em comunhão com Deus e seguem os seus ensinos escolhem o caminho da vida abundante prometida por Cristo. Mateus, capítulo 7, versículo 24; e João, capítulo 10, versículo 10.'},
+ {t:'subtopic', x:'3. As bênçãos da fidelidade.'},
+ {t:'body', x:'Não por acaso, o Senhor promete bênçãos ao povo da aliança, condicionadas à obediência e fidelidade. Deuteronômio, capítulo 28, versículos 1 e 2. No Novo Testamento, os salvos em Cristo também recebem promessas espirituais maravilhosas, concedidas pela graça mediante a fé. Efésios, capítulo 2, versículos 8 e 9. Já fomos abençoados com todas as bênçãos espirituais em Jesus, conforme Efésios, capítulo 1, versículo 3, e isso inclui a adoção como filhos de Deus e a esperança da herança eterna. Primeira Carta de Pedro, capítulo 1, versículos 3 a 5. A Bíblia, portanto, exorta-nos a permanecer fiéis ao Senhor em todas as circunstâncias. Apocalipse, capítulo 2, versículo 10.'},
+ {t:'label', x:'Sinopse 3.'},
+ {t:'body', x:'Deuteronômio continua atual, ensinando fé, obediência e vida em Cristo.'},
+
+ {t:'divider', x:'Conclusão.'},
+ {t:'body', x:'Deuteronômio não é um livro ultrapassado ou sem valor, e sim uma revelação divina que apontava para a vinda de Cristo, em quem tudo se cumpriu. Jesus viveu em perfeita obediência aos mandamentos de Deus e chamou os seus discípulos a seguirem o seu exemplo. João, capítulo 13, versículo 15. Como o Profeta prometido, Ele interpretou plenamente a Lei e permaneceu fiel em todas as coisas, sem ceder ao pecado. O livro de Deuteronômio, portanto, exorta os cristãos da atualidade à prática do amor, do conhecimento e da obediência a Deus, pois somente em Cristo encontramos a verdadeira vida. João, capítulo 14, versículo 6.'},
+
+ {t:'divider', x:'Revisando o Conteúdo.'},
+ {t:'subtopic', x:'Pergunta 1.'},
+ {t:'body', x:'O que é necessário para compreender a relação entre Mateus, capítulo 4, versículo 4, e Deuteronômio, capítulo 8, versículo 3? É necessário observar o contexto das duas passagens. Moisés relembra que Israel foi sustentado por Deus no deserto por meio do maná e aprendeu que a vida depende da Palavra divina. Êxodo, capítulo 16, versículos 2, 3, 12, 14 e 35.'},
+ {t:'subtopic', x:'Pergunta 2.'},
+ {t:'body', x:'O que a expressão O temor ao Senhor expressava? A expressão O temor ao Senhor expressava reverência, fidelidade e obediência integral à Aliança.'},
+ {t:'subtopic', x:'Pergunta 3.'},
+ {t:'body', x:'Como o Senhor Jesus revelou o verdadeiro sentido da Lei? O Senhor Jesus revelou o verdadeiro sentido da Lei e mostrou que ela vai além da obediência exterior, alcançando a pureza do coração.'},
+ {t:'subtopic', x:'Pergunta 4.'},
+ {t:'body', x:'Os memoriais de Deuteronômio e Lucas apontam para o quê? Ambos os memoriais apontam para o cuidado e a graça divina.'},
+ {t:'subtopic', x:'Pergunta 5.'},
+ {t:'body', x:'Com qual tipo de bênçãos fomos abençoados em Jesus? Em Jesus, já fomos abençoados com todas as bênçãos espirituais, conforme Efésios, capítulo 1, versículo 3, incluindo a adoção como filhos de Deus e a esperança da herança eterna. Primeira Carta de Pedro, capítulo 1, versículos 3 a 5.'}
+];
+
+const reader = document.getElementById('reader');
+const segs = [];
+
+function tokenize(el, text){
+  let pos = 0;
+  for(const part of text.split(/(\s+)/)){
+    if(part === '') continue;
+    if(/^\s+$/.test(part)) el.appendChild(document.createTextNode(part));
+    else{
+      const w = document.createElement('span');
+      w.className = 'w'; w.textContent = part;
+      w.dataset.start = pos; w.dataset.end = pos + part.length;
+      el.appendChild(w);
+    }
+    pos += part.length;
+  }
+}
+function addSeg(parent, cls, text){
+  const el = document.createElement('div');
+  el.className = 'seg ' + cls; el.tabIndex = 0;
+  tokenize(el, text);
+  parent.appendChild(el);
+  segs.push(el);
+  return el;
+}
+DATA.forEach(item=>{
+  if(item.t === 'divider' || item.t === 'aux'){
+    const box = document.createElement('div');
+    box.className = item.t === 'aux' ? 'aux' : 'sec-divider';
+    reader.appendChild(box);
+    if(item.t === 'aux'){
+      addSeg(box, 'label', item.label);
+      addSeg(box, 'body', item.x).style.fontStyle = 'italic';
+    } else addSeg(box, '', item.x);
+    return;
+  }
+  addSeg(reader, item.t, item.x);
+});
+
+const synth = window.speechSynthesis;
+let voices = [], current = 0, playing = false, session = 0;
+const $ = id => document.getElementById(id);
+const $play = $('play'), $pause = $('pause'), $stop = $('stop'), $rate = $('rate'), $voice = $('voice'), $status = $('status');
+
+if(!synth){
+  $status.textContent = 'Seu navegador não suporta leitura em voz alta. Tente o Chrome, Edge ou Safari.';
+  $play.disabled = true;
+}
+function loadVoices(){
+  voices = synth.getVoices();
+  const pt = voices.filter(v => /pt/i.test(v.lang));
+  const list = pt.length ? pt : voices;
+  $voice.innerHTML = '';
+  list.forEach(v=>{
+    const o = document.createElement('option');
+    o.value = v.name;
+    o.textContent = v.name + (/pt.?br/i.test(v.lang) ? '  (Brasil)' : '  ['+v.lang+']');
+    $voice.appendChild(o);
+  });
+  const br = list.find(v=>/pt.?br/i.test(v.lang));
+  if(br) $voice.value = br.name;
+}
+if(synth){ loadVoices(); synth.onvoiceschanged = loadVoices; }
+
+function clearWords(el){ el.querySelectorAll('.w.spoken').forEach(w=>w.classList.remove('spoken')); }
+function clearAll(){ segs.forEach(s=>{ s.classList.remove('active'); clearWords(s); }); }
+
+function speakFrom(i, id){
+  if(i >= segs.length){ finish('Leitura concluída.'); return; }
+  current = i;
+  const el = segs[i];
+  clearAll();
+  el.classList.add('active');
+  el.scrollIntoView({behavior:'smooth', block:'center'});
+
+  const u = new SpeechSynthesisUtterance(el.textContent);
+  const v = voices.find(v=>v.name === $voice.value);
+  if(v) u.voice = v;
+  u.lang = (v && v.lang) || 'pt-BR';
+  u.rate = parseFloat($rate.value);
+  const words = Array.from(el.querySelectorAll('.w'));
+  u.onboundary = e=>{
+    if(id !== session || e.charIndex == null) return;
+    clearWords(el);
+    const hit = words.find(w=>e.charIndex < +w.dataset.end);
+    if(hit) hit.classList.add('spoken');
+  };
+  u.onend = u.onerror = ()=>{ if(id === session) speakFrom(i+1, id); };
+  $status.textContent = 'Lendo… trecho ' + (i+1) + ' de ' + segs.length;
+  synth.speak(u);
+}
+function start(i){
+  if(!synth) return;
+  const id = ++session;
+  synth.cancel(); synth.resume();
+  playing = true;
+  $play.disabled = true; $pause.disabled = false; $stop.disabled = false;
+  $pause.textContent = '⏸ Pausar';
+  speakFrom(i, id);
+}
+function finish(msg){
+  session++; playing = false; current = 0;
+  clearAll();
+  $play.disabled = false; $pause.disabled = true; $stop.disabled = true;
+  $pause.textContent = '⏸ Pausar';
+  $status.textContent = msg;
+}
+$play.addEventListener('click', ()=>start(current));
+$pause.addEventListener('click', ()=>{
+  if(!playing) return;
+  if(synth.paused){ synth.resume(); $pause.textContent='⏸ Pausar'; $status.textContent='Retomando…'; }
+  else { synth.pause(); $pause.textContent='▶ Continuar'; $status.textContent='Pausado.'; }
+});
+$stop.addEventListener('click', ()=>{ finish('Parado.'); synth.cancel(); });
+$rate.addEventListener('input', ()=>{ $('rateVal').textContent = parseFloat($rate.value).toFixed(2)+'×'; });
+segs.forEach((el, i)=>{
+  el.addEventListener('click', ()=>start(i));
+  el.addEventListener('keydown', e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); start(i); }});
+});
+window.addEventListener('beforeunload', ()=>{ try{ synth.cancel(); }catch(e){} });
+</script>
+</body>
+</html>
